@@ -1,0 +1,172 @@
+<!-- index.html -->
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GamesForge Studios — Crafting Games</title>
+  <meta name="description"
+    content="GamesForge Studios — innovative video game development studio based in Barcelona, Spain." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="container" role="main">
+    <header>
+      <a class="brand" href="#">
+        <div class="logo">PF</div>
+        <div>
+          <div style="font-weight:800;letter-spacing:.2px">GamesForge Studios</div>
+          <div class="muted-sm">Barcelona, Spain • Video Game Development</div>
+        </div>
+      </a>
+
+      <nav aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#games">Games</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div style="display:flex;gap:10px;align-items:center">
+        <button class="menu-btn" aria-expanded="false" aria-controls="mobile-menu" id="menuBtn">☰</button>
+        <a class="cta" href="#contact">Join Us</a>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-card" aria-labelledby="hero-title">
+        <p class="pill">New Release — Dragon Realms</p>
+        <h1 id="hero-title">Crafting Epic Games for Everyone</h1>
+        <p class="lead">GamesForge Studios creates immersive, story-driven video games. We focus on innovation, stunning
+          visuals, and unforgettable gameplay experiences.</p>
+        <div class="hero-actions">
+          <a class="cta" href="#games">Explore Games</a>
+          <a class="secondary" href="#about">About Us</a>
+        </div>
+
+        <div style="margin-top:22px">
+          <h3 style="margin:0 0 8px">Our Highlights</h3>
+          <div class="grid" style="grid-template-columns:repeat(3,1fr);margin-top:12px">
+            <div class="card">
+              <strong>Dragon Realms</strong>
+              <p class="small muted">Open-world fantasy RPG with rich storytelling and multiplayer features.</p>
+            </div>
+            <div class="card">
+              <strong>Pixel Racer</strong>
+              <p class="small muted">High-speed futuristic racing game with customizable vehicles.</p>
+            </div>
+            <div class="card">
+              <strong>Studio Services</strong>
+              <p class="small muted">Game design consultation, asset creation, and QA testing for other studios.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside
+        style="padding:18px;border-radius:12px;background:linear-gradient(180deg,#2b2b2b, #1c1c1c);box-shadow:var(--shadow);">
+        <h3 style="margin:0 0 8px">Quick Facts</h3>
+        <p class="muted-sm" style="margin:0 0 12px">Founded: 2015 • Based in Barcelona • Focus: PC & Console Games</p>
+        <div style="display:grid;gap:8px">
+          <div style="display:flex;justify-content:space-between"><span class="muted-sm">Games
+              Released</span><strong>12</strong></div>
+          <div style="display:flex;justify-content:space-between"><span class="muted-sm">Awards</span><strong>5</strong>
+          </div>
+          <div style="display:flex;justify-content:space-between"><span class="muted-sm">Team
+              Size</span><strong>40+</strong></div>
+        </div>
+        <div style="margin-top:14px">
+          <a class="secondary" href="#contact">Contact Us</a>
+        </div>
+      </aside>
+    </section>
+
+    <section id="about" style="margin-top:8px">
+      <div class="hero-card">
+        <h2 style="margin-top:0">About GamesForge</h2>
+        <p class="muted">GamesForge Studios is a Barcelona-based game development studio creating immersive,
+          story-driven video games for PC and consoles. Our focus is on innovation, stunning visuals, and unforgettable
+          gameplay experiences.</p>
+      </div>
+    </section>
+
+    <section id="games" style="margin-top:16px">
+      <h2 style="margin-bottom:8px">Featured Games</h2>
+      <div class="grid">
+        <article class="card" aria-labelledby="g1">
+          <h3 id="g1">Dragon Realms</h3>
+          <p>Open-world RPG with fantasy adventures, quests, and multiplayer options.</p>
+        </article>
+        <article class="card" aria-labelledby="g2">
+          <h3 id="g2">Pixel Racer</h3>
+          <p>Futuristic racing game with customizable vehicles and online competitions.</p>
+        </article>
+        <article class="card" aria-labelledby="g3">
+          <h3 id="g3">Star Explorer</h3>
+          <p>Space exploration and strategy game with procedurally generated galaxies.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="services" style="margin-top:18px">
+      <h2 style="margin-bottom:8px">Studio Services</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Game Design Consultation</h3>
+          <p class="muted">Expert advice for indie studios and game projects.</p>
+        </div>
+        <div class="card">
+          <h3>Asset Creation</h3>
+          <p class="muted">3D models, textures, and animation for your games.</p>
+        </div>
+        <div class="card">
+          <h3>QA Testing</h3>
+          <p class="muted">Comprehensive testing to ensure your games run flawlessly.</p>
+        </div>
+      </div>
+    </section>
+
+    <section style="margin-top:18px">
+      <h2 style="margin-bottom:10px">Testimonials</h2>
+      <div class="testimonials">
+        <div class="t">
+          <strong>Lucia, Gamer</strong>
+          <p class="muted">"Dragon Realms blew me away! The story and world are incredible."</p>
+        </div>
+        <div class="t">
+          <strong>Marc, Developer</strong>
+          <p class="muted">"GamesForge helped us with asset creation. Professional and fast!"</p>
+        </div>
+        <div class="t">
+          <strong>AlphaSnipper97, Gamer</strong>
+          <p class="muted">"Activision 😡😡😡"</p>
+        </div>
+        <div class="t">
+          <strong>elXokas, Expert</strong>
+          <p class="muted">"That was epic!"</p>
+        </div>
+      </div>
+    </section>
+
+    <footer id="contact">
+      <div>
+        <div style="font-weight:800">GamesForge Studios</div>
+        <div class="muted-sm">Barcelona, Spain • contact@GamesForge.example • +34 93 000 0000</div>
+      </div>
+      <div style="text-align:right">
+        <div class="muted-sm">Subscribe to our newsletter</div>
+        <div style="margin-top:8px;display:flex;gap:8px;justify-content:flex-end;align-items:center">
+          <input aria-label="email" placeholder="you@email.com" />
+          <button class="cta">Subscribe</button>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="scripts.js"></script>
+</body>
+
+</html>
